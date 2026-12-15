@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-paper text-ink antialiased;font-family:'Segoe UI',system-ui,sans-serif}
+@media print{.no-print{display:none!important}}
+@layer components{.btn{@apply inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 font-semibold hover:bg-brand-light}
+.btn-primary{@apply inline-flex items-center gap-2 rounded-xl bg-brand px-5 py-2.5 font-bold text-white hover:bg-brand-dark}}
